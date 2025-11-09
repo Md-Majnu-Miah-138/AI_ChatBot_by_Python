@@ -1,0 +1,17 @@
+Collecting keras
+  Using cached keras-3.12.0-py3-none-any.whl.metadata (5.9 kB)
+Requirement already satisfied: absl-py in ./venv/lib/python3.12/site-packages (from keras) (2.3.1)
+Requirement already satisfied: numpy in ./venv/lib/python3.12/site-packages (from keras) (2.3.4)
+Requirement already satisfied: rich in ./venv/lib/python3.12/site-packages (from keras) (14.2.0)
+Requirement already satisfied: namex in ./venv/lib/python3.12/site-packages (from keras) (0.1.0)
+Requirement already satisfied: h5py in ./venv/lib/python3.12/site-packages (from keras) (3.15.1)
+Requirement already satisfied: optree in ./venv/lib/python3.12/site-packages (from keras) (0.17.0)
+Requirement already satisfied: ml-dtypes in ./venv/lib/python3.12/site-packages (from keras) (0.5.3)
+Requirement already satisfied: packaging in ./venv/lib/python3.12/site-packages (from keras) (25.0)
+Requirement already satisfied: typing-extensions>=4.6.0 in ./venv/lib/python3.12/site-packages (from optree->keras) (4.15.0)
+Requirement already satisfied: markdown-it-py>=2.2.0 in ./venv/lib/python3.12/site-packages (from rich->keras) (4.0.0)
+Requirement already satisfied: pygments<3.0.0,>=2.13.0 in ./venv/lib/python3.12/site-packages (from rich->keras) (2.19.2)
+Requirement already satisfied: mdurl~=0.1 in ./venv/lib/python3.12/site-packages (from markdown-it-py>=2.2.0->rich->keras) (0.1.2)
+Using cached keras-3.12.0-py3-none-any.whl (1.5 MB)
+Installing collected packages: keras
+Successfully installed keras-3.12.0

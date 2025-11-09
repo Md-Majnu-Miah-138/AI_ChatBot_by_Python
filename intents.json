@@ -1,0 +1,118 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "Hi",
+        "Hello",
+        "Hey",
+        "Good morning",
+        "Good evening",
+        "How are you",
+        "What's up?"
+      ],
+      "responses": [
+        "Hello! How can I assist you today?",
+        "Hi there! Our AI assistant is ready to help you with any queries.",
+        "Greetings! How may I support you today?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "Goodbye", "See you later", "Exit", "Quit"],
+      "responses": [
+        "Goodbye! Feel free to reach out anytime.",
+        "See you soon! Our assistant will always be here to help.",
+        "Thank you for visiting! Have a wonderful day."
+      ]
+    },
+    {
+      "tag": "services",
+      "patterns": [
+        "What services do you offer?",
+        "Do you provide AI solutions?",
+        "Can you help with automation?",
+        "Tell me about your products"
+      ],
+      "responses": [
+        "We provide AI, ML, data analytics, automation, and chatbot development services.",
+        "Our solutions include business intelligence, AI-powered automation, and custom software consulting.",
+        "Yes! We tailor our AI and ML solutions to your business needs."
+      ]
+    },
+    {
+      "tag": "pricing",
+      "patterns": [
+        "How much does it cost?",
+        "What is your pricing?",
+        "Do you offer free trial?",
+        "Tell me about your packages"
+      ],
+      "responses": [
+        "We offer flexible pricing depending on the project scope. Small projects may start with a free consultation.",
+        "Our commercial packages vary based on services — I can provide a detailed quote if you like.",
+        "Yes, we have trial/demo options available for evaluation before you commit."
+      ]
+    },
+    {
+      "tag": "contact",
+      "patterns": [
+        "How can I contact you?",
+        "What is your email?",
+        "Do you have a phone number?",
+        "Where is your office?"
+      ],
+      "responses": [
+        "You can reach our support team via email at support@company.com or call us at +123456789.",
+        "Our office is located at 123 Tech Street, Innovation City. You can also contact us online anytime.",
+        "For business inquiries, please use our contact form on the website — we respond within 24 hours."
+      ]
+    },
+    {
+      "tag": "careers",
+      "patterns": [
+        "Are you hiring?",
+        "How can I apply for a job?",
+        "Do you have any openings?",
+        "Internships available?"
+      ],
+      "responses": [
+        "We regularly look for talented people! Check our Careers page for current openings.",
+        "You can submit your resume online — our recruitment team will review it within 3-5 business days.",
+        "Yes, we offer both internships and full-time positions depending on availability."
+      ]
+    },
+    {
+      "tag": "security",
+      "patterns": [
+        "Is my data safe?",
+        "How secure is your platform?",
+        "Do you follow GDPR?",
+        "Tell me about privacy policy"
+      ],
+      "responses": [
+        "Your data security is our top priority. We use advanced encryption and secure cloud servers.",
+        "Yes, we comply with GDPR and other international privacy standards.",
+        "We ensure end-to-end protection of your data with robust security protocols."
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "Much appreciated", "Thanks a lot"],
+      "responses": [
+        "You’re welcome! Always happy to help.",
+        "Glad I could assist you!",
+        "Anytime! Feel free to ask if you need more information."
+      ]
+    },
+    {
+      "tag": "invalid",
+      "patterns": [".*"],
+      "responses": [
+        "I’m sorry, I didn’t understand that. Can you rephrase your question?",
+        "Hmm, I’m not sure about that. Could you ask differently?",
+        "I might not have the right answer yet, but I can try to help!"
+      ]
+    }
+  ]
+}
